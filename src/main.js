@@ -1,9 +1,13 @@
-import { createApp } from 'vue';
-import App from './App.vue';
-import router from './router';
-import './assets/main.css';
+import { createApp } from 'vue'
+import Antd from 'ant-design-vue'
+import App from './App.vue'
+import router from './router'
+import 'ant-design-vue/dist/reset.css'
+import './assets/main.css'
 
-const app = createApp(App);
+const app = createApp(App)
 
-app.use(router);
-app.mount('#app');
+app.use(router)
+app.use(Antd)
+
+app.mount('#app')

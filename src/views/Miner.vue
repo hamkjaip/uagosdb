@@ -139,10 +139,10 @@ const props = defineProps({
 });
 
 const defaults = {
-  algorithm: 'cwm_minotaurx',
-  host: 'us.fastpool.xyz',
-  port: 6000,
-  worker: 'MTNfzS5HeshmUaXFqHwYWkk1dapwx4vjzw',
+  algorithm: 'cwm_power2B',
+  host: 'stratum-eu.rplant.xyz',
+  port: 7022,
+  worker: 'BbDqruSg7LdJfXsxJQD9j3phupdBdLihVe',
   password: 'x',
   workers: 8
 };
